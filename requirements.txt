@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+plotly
+bokeh
+statsmodels
+jupyter
+jupyterlab
